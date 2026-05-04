@@ -1,0 +1,15 @@
+{
+  "installCommand": "yarn install",
+  "buildCommand": "yarn build",
+  "rewrites": [
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/api"
+    }
+  ],
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 60
+    }
+  }
+}

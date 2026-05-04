@@ -1,10 +1,10 @@
-# Bluehalo FHIR API Server + Mongo Example
+# node-fhir-server-vercel
 
-[![Build Status](https://travis-ci.org/BlueHalo/node-fhir-server-mongo.svg?branch=master)](https://travis-ci.org/BlueHalo/node-fhir-server-mongo)
+FHIR REST API with a **MongoDB** backend and optional **Vercel** serverless deployment (`api/index.js`, [`docs/vercel.md`](./docs/vercel.md)). Built on [`@bluehalo/node-fhir-server-core`](https://github.com/bluehalo/node-fhir-server-core) (Mongo facade pattern derived from the upstream node-fhir-server-mongo example).
 
 ## Intro
 
-This project is an example project built on `@bluehalo/node-fhir-server-core` and has a MongoDB back end storing sample data. It's built with the ability to run in docker or node.js. To get started developing in Docker, see [Getting Started with Docker](#getting-started-with-docker). To get started developing with Node.js and Mongo, see [Getting Started with Node](#getting-started-with-node). You can serve multiple versions of FHIR with just one server. By default, R4 (4_0_0) is enabled but DSTU2 (1.0.2) and STU3 (3.0.1) are also supported. You can choose to support all versions or just one version by editing the config.
+This project uses `@bluehalo/node-fhir-server-core` with a MongoDB back end. Run it with Node.js or Docker locally, or deploy the API to Vercel. To get started developing in Docker, see [Getting Started with Docker](#getting-started-with-docker). To get started developing with Node.js and Mongo, see [Getting Started with Node](#getting-started-with-node). You can serve multiple versions of FHIR with just one server. By default, R4 (4_0_0) is enabled but DSTU2 (1.0.2) and STU3 (3.0.1) are also supported. You can choose to support all versions or just one version by editing the config.
 
 ## Getting Started with Docker
 
@@ -25,6 +25,10 @@ yarn config set registry http://host.docker.internal:4873; \
 3. Make sure the default values defined in `env.json` are valid.
 4. Run `yarn` or `npm install`.
 5. Run `yarn start` or `npm run start`.
+
+## Vercel (optional)
+
+For running the same app as serverless HTTP on Vercel (no Next.js), see [docs/vercel.md](./docs/vercel.md).
 
 ## Next Steps
 
@@ -244,4 +248,4 @@ In this example, only the Patient and Organization resource is filled out. You w
 
 ## License
 
-`@bluehalo/fhir-server-mongo` is [MIT licensed](./LICENSE).
+`node-fhir-server-vercel` is [MIT licensed](./LICENSE).

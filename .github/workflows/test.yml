@@ -13,7 +13,7 @@ jobs:
         options: --privileged
 
     env:
-      FHIR_CONTAINER_NAME: 'node-fhir-server-mongo-fhir-1'
+      FHIR_CONTAINER_NAME: 'node-fhir-server-vercel-fhir-1'
       VERSION: '4_0_0'
       PORT: '3000'
 

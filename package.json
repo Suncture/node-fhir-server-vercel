@@ -1,9 +1,8 @@
 {
-  "name": "@bluehalo/node-fhir-server-mongo",
+  "name": "node-fhir-server-vercel",
   "version": "2.1.0",
-  "description": "FHIR Facade Server implementing @bluehalo/node-fhir-server-core",
+  "description": "FHIR REST server with MongoDB and Vercel serverless support, built on @bluehalo/node-fhir-server-core",
   "main": "src/index.js",
-  "repository": "https://github.com/BlueHalo/node-fhir-server-mongo.git",
   "contributors": [
     "Robert Winterbottom <rwinterbottom@asymmetrik.com>",
     "Jon Lee <jlee@asymmetrik.com>",
@@ -15,9 +14,11 @@
   },
   "scripts": {
     "start": "node src/index.js",
+    "build": "node --check src/index.js && node --check src/bootstrap.js && node --check api/index.js",
+    "build:lint": "eslint \"src/**/*.js\" \"api/**/*.js\"",
     "nodemon": "cross-env NODE_ENV=development; node scripts/nodemon;",
     "test": "yarn run test:lint",
-    "test:lint": "eslint \"src/**/*.js\"",
+    "test:lint": "eslint \"src/**/*.js\" \"api/**/*.js\"",
     "test:jest": "jest --forceExit",
     "prettier-check": "prettier --check \"**/*.{js,mjs,cjs,jsx,json,ts,tsx,md,mdx,css,html,yml,yaml,scss,less,graphql,graphqls,gql}\"",
     "prettier-fix": "prettier --write \"**/*.{js,mjs,cjs,jsx,json,ts,tsx,md,mdx,css,html,yml,yaml,scss,less,graphql,graphqls,gql}\""
@@ -41,6 +42,7 @@
     "moment-timezone": "^0.5.45",
     "mongodb": "^6.8.1",
     "object-hash": "^3.0.0",
+    "serverless-http": "^4.0.0",
     "var": "^0.4.0"
   },
   "devDependencies": {

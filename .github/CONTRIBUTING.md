@@ -1,12 +1,12 @@
 # Contributing
 
-The `@bluehalo/node-fhir-server-mongo` is designed to be a wrapper around `@bluehalo/node-fhir-server-core` which provides a mongo based backend to it.
+The `node-fhir-server-vercel` project wraps `@bluehalo/node-fhir-server-core` with a MongoDB backend and Vercel serverless entrypoints.
 
-General guidelines for contributing to `@bluehalo/node-fhir-server-mongo` are listed below.
+General guidelines for contributing to `node-fhir-server-vercel` are listed below.
 
 ## Filing Issues
 
-Try to explain the current behavior, expected behavior, provide a reproducible case demonstrating your problem, and your versions of node, `@bluehalo/node-fhir-server-core`, `@bluehalo/node-fhir-server-mongo`, and your OS so I and/or others can provide assistance to you as best as possible.
+Try to explain the current behavior, expected behavior, provide a reproducible case demonstrating your problem, and your versions of node, `@bluehalo/node-fhir-server-core`, `node-fhir-server-vercel`, and your OS so I and/or others can provide assistance to you as best as possible.
 
 ## Submitting pull requests
 
