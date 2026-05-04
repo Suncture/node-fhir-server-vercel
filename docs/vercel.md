@@ -1,6 +1,8 @@
 # Vercel (serverless)
 
-This repo can run on Vercel using [`api/index.js`](../api/index.js) and [`serverless-http`](https://github.com/dougmoscrop/serverless-http). FHIR routes stay at the site root (for example `/4_0_0/metadata`) via [`vercel.json`](../vercel.json) rewrites to `/api`.
+**suncture-fhir** can run on Vercel using [`api/index.js`](../api/index.js) and [`serverless-http`](https://github.com/dougmoscrop/serverless-http). FHIR routes stay at the site root (for example `/4_0_0/metadata`) via [`vercel.json`](../vercel.json) rewrites to `/api`.
+
+A minimal [`public/`](../public/) directory exists so Vercel’s default expectation for a static output folder after build is satisfied (API-only projects otherwise hit “No Output Directory named public”).
 
 ## Environment variables
 

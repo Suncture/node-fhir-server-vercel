@@ -1,4 +1,4 @@
-# node-fhir-server-vercel
+# suncture-fhir
 
 FHIR REST API with a **MongoDB** backend and optional **Vercel** serverless deployment (`api/index.js`, [`docs/vercel.md`](./docs/vercel.md)). Built on [`@bluehalo/node-fhir-server-core`](https://github.com/bluehalo/node-fhir-server-core) (Mongo facade pattern derived from the upstream node-fhir-server-mongo example).
 
@@ -248,4 +248,4 @@ In this example, only the Patient and Organization resource is filled out. You w
 
 ## License
 
-`node-fhir-server-vercel` is [MIT licensed](./LICENSE).
+`suncture-fhir` is [MIT licensed](./LICENSE).

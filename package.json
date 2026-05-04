@@ -1,7 +1,7 @@
 {
-  "name": "node-fhir-server-vercel",
+  "name": "suncture-fhir",
   "version": "2.1.0",
-  "description": "FHIR REST server with MongoDB and Vercel serverless support, built on @bluehalo/node-fhir-server-core",
+  "description": "Suncture FHIR REST server (MongoDB + Vercel) built on @bluehalo/node-fhir-server-core",
   "main": "src/index.js",
   "contributors": [
     "Robert Winterbottom <rwinterbottom@asymmetrik.com>",

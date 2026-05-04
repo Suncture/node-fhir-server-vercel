@@ -1,12 +1,12 @@
 # Contributing
 
-The `node-fhir-server-vercel` project wraps `@bluehalo/node-fhir-server-core` with a MongoDB backend and Vercel serverless entrypoints.
+The `suncture-fhir` project wraps `@bluehalo/node-fhir-server-core` with a MongoDB backend and Vercel serverless entrypoints.
 
-General guidelines for contributing to `node-fhir-server-vercel` are listed below.
+General guidelines for contributing to `suncture-fhir` are listed below.
 
 ## Filing Issues
 
-Try to explain the current behavior, expected behavior, provide a reproducible case demonstrating your problem, and your versions of node, `@bluehalo/node-fhir-server-core`, `node-fhir-server-vercel`, and your OS so I and/or others can provide assistance to you as best as possible.
+Try to explain the current behavior, expected behavior, provide a reproducible case demonstrating your problem, and your versions of node, `@bluehalo/node-fhir-server-core`, `suncture-fhir`, and your OS so I and/or others can provide assistance to you as best as possible.
 
 ## Submitting pull requests
 
