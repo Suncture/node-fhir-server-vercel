@@ -1,5 +1,7 @@
 # suncture-fhir
 
+> **Deprecated for production.** This Mongo + BlueHalo stack is reference only. Active FHIR R4 work lives in [`suncture-web/packages/fhir-r4`](../suncture-web/packages/fhir-r4) deployed at `r4.suncture.io`. See [`suncture-web/docs/FHIR_R4_MIGRATION.md`](../suncture-web/docs/FHIR_R4_MIGRATION.md).
+
 FHIR REST API with a **MongoDB** backend and optional **Vercel** serverless deployment (`api/index.js`, [`docs/vercel.md`](./docs/vercel.md)). Built on [`@bluehalo/node-fhir-server-core`](https://github.com/bluehalo/node-fhir-server-core) (Mongo facade pattern derived from the upstream node-fhir-server-mongo example).
 
 ## Intro

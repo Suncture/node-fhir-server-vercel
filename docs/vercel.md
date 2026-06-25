@@ -1,5 +1,7 @@
 # Vercel (serverless)
 
+> **Deprecated for production.** This fhir-server Vercel wiring is reference only. Production FHIR R4 deploys via [`suncture-web/src/app/api/r4/[[...path]]/route.ts`](../../suncture-web/src/app/api/r4/[[...path]]/route.ts). See [`suncture-web/docs/FHIR_R4_MIGRATION.md`](../../suncture-web/docs/FHIR_R4_MIGRATION.md).
+
 **suncture-fhir** can run on Vercel using [`api/index.js`](../api/index.js) and [`serverless-http`](https://github.com/dougmoscrop/serverless-http). FHIR routes stay at the site root (for example `/4_0_0/metadata`) via [`vercel.json`](../vercel.json) rewrites to `/api`.
 
 A minimal [`public/`](../public/) directory exists so Vercel’s default expectation for a static output folder after build is satisfied (API-only projects otherwise hit “No Output Directory named public”).
