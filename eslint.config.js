@@ -79,4 +79,11 @@ module.exports = [
       yoda: [2, 'never'],
     },
   },
+  {
+    files: ['tests/**/*.js'],
+    languageOptions: {
+      ecmaVersion: 2022,
+      sourceType: 'commonjs',
+    },
+  },
 ];
